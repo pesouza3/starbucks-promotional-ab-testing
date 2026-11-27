@@ -1,4 +1,3 @@
-cat > .gitignore << 'EOF'
 # Python
 __pycache__/
 *.py[cod]
@@ -9,9 +8,12 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# Data - never upload raw datasets
+# Raw and processed data
 data/raw/*
+!data/raw/.gitkeep
+
 data/processed/*
+!data/processed/.gitkeep
 
 # Original compressed dataset
 data.tar.gz
@@ -24,4 +26,3 @@ data.tar.gz
 
 # IDE
 .vscode/
-EOF
