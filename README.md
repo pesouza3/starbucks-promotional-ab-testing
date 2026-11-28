@@ -13,6 +13,14 @@ could be targeted more efficiently.
 > therefore presented as observed treatment–control differences and
 > model-based targeting estimates—not as definitive causal effects.
 
+## Live Dashboard
+
+Explore the interactive campaign performance dashboard:
+
+🚀 **[Open the Starbucks Promotional Campaign Dashboard](https://starbucks-promotional-ab-testing.streamlit.app/)**
+
+The dashboard presents observed Treatment and Control conversion, compares results across Training and Test samples, and explores model-based customer targeting scenarios. Financial outputs depend on the editable contribution-margin assumption.
+
 ## Project Overview
 
 Promotional campaigns create a practical allocation problem: sending an
@@ -298,7 +306,9 @@ complete successfully before Notebook 05 is run.
 
 ### 6. Launch the dashboard
 
-From the project root, run:
+The deployed version is available here: [Starbucks Promotional Campaign Dashboard](https://starbucks-promotional-ab-testing.streamlit.app/).
+
+To run it locally, from the project root execute:
 
 ``` bash
 streamlit run dashboard/app.py
